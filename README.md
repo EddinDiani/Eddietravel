@@ -5,7 +5,7 @@ For more, connect with me ➡️ Email | WhatsApp
 
 <h1 align="center">🌍 Website Preview</h1>
 🔗 Live Website ➡️ eddindiani.co.ke
-<img src="./images/N1.jpeg" width="900"> <img src="./images/N2.jpeg" width="900"> <img src="./images/N3.jpeg" width="900"> <img src="./images/N4.jpeg" width="900">
+
 🌟 Features
 ✅ Fully Responsive Design
 ✅ Clean HTML/CSS with custom JavaScript
